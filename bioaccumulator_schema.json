@@ -1,0 +1,157 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Bioaccumulator Plant Database Schema",
+  "description": "Schema for plant bioaccumulator nutrient concentration data",
+  "type": "object",
+  "properties": {
+    "plants": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/plant"
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "description": "Database version"
+        },
+        "last_updated": {
+          "type": "string",
+          "format": "date",
+          "description": "Last update date"
+        },
+        "source": {
+          "type": "string",
+          "description": "Data source reference"
+        }
+      }
+    }
+  },
+  "definitions": {
+    "plant": {
+      "type": "object",
+      "properties": {
+        "common_name": {
+          "type": "string",
+          "description": "Common name of the plant"
+        },
+        "scientific_name": {
+          "type": "string",
+          "description": "Scientific/botanical name"
+        },
+        "nutrients": {
+          "type": "object",
+          "properties": {
+            "nitrogen": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "phosphorus": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "potassium": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "calcium": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "magnesium": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "sulfur": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "iron": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "manganese": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "zinc": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "copper": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "boron": {
+              "$ref": "#/definitions/nutrient_concentration"
+            },
+            "molybdenum": {
+              "$ref": "#/definitions/nutrient_concentration"
+            }
+          }
+        },
+        "characteristics": {
+          "type": "object",
+          "properties": {
+            "growth_habit": {
+              "type": "string",
+              "enum": ["annual", "perennial", "biennial"],
+              "description": "Plant life cycle"
+            },
+            "hardiness_zones": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 13
+              },
+              "description": "USDA hardiness zones"
+            },
+            "height_cm": {
+              "type": "object",
+              "properties": {
+                "min": {"type": "number"},
+                "max": {"type": "number"}
+              }
+            },
+            "harvest_time_days": {
+              "type": "integer",
+              "description": "Days to harvest for maximum nutrient concentration"
+            },
+            "biomass_yield_kg_per_m2": {
+              "type": "number",
+              "description": "Expected biomass yield per square meter"
+            }
+          }
+        },
+        "usage_notes": {
+          "type": "string",
+          "description": "Special considerations for use as fertilizer"
+        }
+      },
+      "required": ["common_name", "nutrients"]
+    },
+    "nutrient_concentration": {
+      "type": "object",
+      "description": "Nutrient concentration range as percentage of dry weight",
+      "properties": {
+        "min": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Minimum concentration percentage"
+        },
+        "max": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Maximum concentration percentage"
+        },
+        "average": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Average concentration percentage"
+        },
+        "unit": {
+          "type": "string",
+          "enum": ["percent_dry_weight", "ppm", "mg/kg"],
+          "default": "percent_dry_weight"
+        }
+      },
+      "required": ["min", "max"]
+    }
+  }
+}

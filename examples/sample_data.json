@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2025-01-15",
+    "source": "Nutrient Bioaccumulator Database"
+  },
+  "plants": [
+    {
+      "common_name": "Comfrey",
+      "scientific_name": "Symphytum officinale",
+      "nutrients": {
+        "nitrogen": {
+          "min": 1.8,
+          "max": 2.5,
+          "average": 2.15,
+          "unit": "percent_dry_weight"
+        },
+        "phosphorus": {
+          "min": 0.3,
+          "max": 0.7,
+          "average": 0.5,
+          "unit": "percent_dry_weight"
+        },
+        "potassium": {
+          "min": 3.5,
+          "max": 5.3,
+          "average": 4.4,
+          "unit": "percent_dry_weight"
+        },
+        "calcium": {
+          "min": 1.2,
+          "max": 2.0,
+          "average": 1.6,
+          "unit": "percent_dry_weight"
+        }
+      },
+      "characteristics": {
+        "growth_habit": "perennial",
+        "hardiness_zones": [3, 4, 5, 6, 7, 8, 9],
+        "height_cm": {
+          "min": 60,
+          "max": 120
+        },
+        "harvest_time_days": 60,
+        "biomass_yield_kg_per_m2": 2.5
+      },
+      "usage_notes": "Excellent potassium accumulator. Cut before flowering for best nutrient content. Can be harvested 3-4 times per season."
+    },
+    {
+      "common_name": "Red Clover",
+      "scientific_name": "Trifolium pratense",
+      "nutrients": {
+        "nitrogen": {
+          "min": 2.0,
+          "max": 3.5,
+          "average": 2.75,
+          "unit": "percent_dry_weight"
+        },
+        "phosphorus": {
+          "min": 0.4,
+          "max": 0.6,
+          "average": 0.5,
+          "unit": "percent_dry_weight"
+        },
+        "potassium": {
+          "min": 1.8,
+          "max": 2.5,
+          "average": 2.15,
+          "unit": "percent_dry_weight"
+        }
+      },
+      "characteristics": {
+        "growth_habit": "perennial",
+        "hardiness_zones": [3, 4, 5, 6, 7, 8],
+        "height_cm": {
+          "min": 20,
+          "max": 60
+        },
+        "harvest_time_days": 45,
+        "biomass_yield_kg_per_m2": 1.8
+      },
+      "usage_notes": "Nitrogen-fixing legume. Best harvested at early bloom stage. Excellent green manure crop."
+    },
+    {
+      "common_name": "Stinging Nettle",
+      "scientific_name": "Urtica dioica",
+      "nutrients": {
+        "nitrogen": {
+          "min": 2.5,
+          "max": 4.0,
+          "average": 3.25,
+          "unit": "percent_dry_weight"
+        },
+        "phosphorus": {
+          "min": 0.3,
+          "max": 0.5,
+          "average": 0.4,
+          "unit": "percent_dry_weight"
+        },
+        "potassium": {
+          "min": 1.5,
+          "max": 2.5,
+          "average": 2.0,
+          "unit": "percent_dry_weight"
+        },
+        "iron": {
+          "min": 150,
+          "max": 350,
+          "average": 250,
+          "unit": "ppm"
+        }
+      },
+      "characteristics": {
+        "growth_habit": "perennial",
+        "hardiness_zones": [3, 4, 5, 6, 7, 8, 9, 10],
+        "height_cm": {
+          "min": 60,
+          "max": 200
+        },
+        "harvest_time_days": 50,
+        "biomass_yield_kg_per_m2": 2.0
+      },
+      "usage_notes": "High nitrogen content. Also accumulates iron and trace minerals. Harvest before flowering. Handle with gloves."
+    },
+    {
+      "common_name": "Kelp/Seaweed",
+      "scientific_name": "Ascophyllum nodosum",
+      "nutrients": {
+        "nitrogen": {
+          "min": 1.0,
+          "max": 1.5,
+          "average": 1.25,
+          "unit": "percent_dry_weight"
+        },
+        "phosphorus": {
+          "min": 0.1,
+          "max": 0.3,
+          "average": 0.2,
+          "unit": "percent_dry_weight"
+        },
+        "potassium": {
+          "min": 2.0,
+          "max": 4.0,
+          "average": 3.0,
+          "unit": "percent_dry_weight"
+        },
+        "iron": {
+          "min": 100,
+          "max": 200,
+          "average": 150,
+          "unit": "ppm"
+        },
+        "zinc": {
+          "min": 20,
+          "max": 50,
+          "average": 35,
+          "unit": "ppm"
+        }
+      },
+      "characteristics": {
+        "growth_habit": "perennial",
+        "hardiness_zones": null,
+        "height_cm": null,
+        "harvest_time_days": null,
+        "biomass_yield_kg_per_m2": null
+      },
+      "usage_notes": "Marine bioaccumulator. Rich in micronutrients and growth hormones. Excellent source of trace minerals."
+    },
+    {
+      "common_name": "Alfalfa",
+      "scientific_name": "Medicago sativa",
+      "nutrients": {
+        "nitrogen": {
+          "min": 2.0,
+          "max": 3.0,
+          "average": 2.5,
+          "unit": "percent_dry_weight"
+        },
+        "phosphorus": {
+          "min": 0.4,
+          "max": 0.7,
+          "average": 0.55,
+          "unit": "percent_dry_weight"
+        },
+        "potassium": {
+          "min": 1.5,
+          "max": 2.5,
+          "average": 2.0,
+          "unit": "percent_dry_weight"
+        },
+        "calcium": {
+          "min": 2.0,
+          "max": 3.0,
+          "average": 2.5,
+          "unit": "percent_dry_weight"
+        }
+      },
+      "characteristics": {
+        "growth_habit": "perennial",
+        "hardiness_zones": [3, 4, 5, 6, 7, 8, 9],
+        "height_cm": {
+          "min": 30,
+          "max": 90
+        },
+        "harvest_time_days": 40,
+        "biomass_yield_kg_per_m2": 2.2
+      },
+      "usage_notes": "Deep-rooted nitrogen fixer. Excellent calcium source. Cut at 10% bloom for best quality."
+    }
+  ]
+}
